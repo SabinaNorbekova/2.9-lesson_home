@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My to do web site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <div class="main_wrapper">
+            <div class="navbar_wrapper">
+                <div class="navbar_first">
+                    <h1>Expense Tracker</h1>
+                    <p>Track your expenses</p>
+                </div>
+                <div class="navbar_second">
+                    <button id="addExpenseBtn">+Add Expense</button>
+                </div>
+            </div>
+
+
+            <form id="expenseForm" style="display: none;" class="form_wrapper">
+                <div class="form_group">
+                    <label>Date</label>
+                    <input type="date" id="date" required>
+                </div>
+                <div class="form_group">
+                    <label>Amount</label>
+                    <input type="number" id="amount" placeholder="$ 0.00" required>
+                </div>
+                <div class="form_group">
+                    <label>Category</label>
+                    <select id="category" required>
+                        <option>Select a category</option>
+                        <option>Food</option>
+                        <option>Transport</option>
+                        <option>Shopping</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form_group">
+                    <label>Description</label>
+                    <input type="text" id="description" placeholder="Lunch, groceries, etc.">
+                </div>
+                <button type="button" id="cancelBtn">Cancel</button>
+                <button type="submit">Save Expense</button>
+            </form>
+
+
+            <div id="expensesList"></div>
+
+
+
+
+
+            <div class="search_wrapper">
+                <img src="img.jpg" alt="search">
+                <input type="text" placeholder="Search expenses...">
+            </div>
+            <div class="field_wrapper">
+                <h2>No expenses yet. Add your first expense to get started.</h2>
+            </div>
+            <div class="last_wrapper">
+                <div>
+                    <p>Total Expenses</p>
+                </div>
+                <div>
+                    <p>$0.00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+
+
+</body>
+
+
+
+
+</html>

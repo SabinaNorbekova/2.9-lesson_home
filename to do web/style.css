@@ -1,0 +1,146 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main_wrapper {
+    width: 1140px;
+    margin: 0 auto;
+    background-color: #fff;
+    border: 1px solid rgb(180, 178, 178);
+    border-radius: 4px;
+    margin-top: 30px;
+}
+
+.navbar_first {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar_second {
+    display: flex;
+}
+
+.navbar_second button {
+    height: 35px;
+    width: 140px;
+}
+
+.navbar_wrapper {
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    width: 1100px;
+    margin: 0 auto;
+    padding: 14px
+}
+
+.search_wrapper {
+    display: flex;
+    align-items: center;
+    width: 1070px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 4px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    /* outline: auto; */
+}
+
+.search_wrapper input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 14px;
+}
+
+.field_wrapper {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 75px;
+    background-color: #fff;
+}
+
+.field_wrapper h2 {
+    text-align: center;
+    font-size: 16px;
+    color: darkgray;
+}
+
+.last_wrapper {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 14px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+
+.last_wrapper p {
+    font-size: 20px;
+}
+
+
+
+
+/*form uchun(yaxshilash kk)*/
+.form_wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fafafa;
+  }
+  
+  .form_group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form_group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .form_group input, 
+  .form_group select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  #cancelBtn {
+    background: #eee;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+  
+  #cancelBtn:hover {
+    background: #ddd;
+  }
+  
+  form button[type="submit"] {
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+  
+  form button[type="submit"]:hover {
+    background: #333;
+  }
+  
+  .expense_item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+  }
+  
